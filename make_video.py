@@ -295,10 +295,19 @@ MIN_CLIP_MOTION = 2.5
 mot = {}
 extra = ["person using laptop at desk", "hands writing notes", "person walking street", "hands typing keyboard", "person using smartphone", "dog on grass", "puppy sleeping", "dog running park", "person petting dog", "dog bowl", "woman with dog", "man walking dog", "dog on couch", "golden retriever", "puppy cute", "dog backyard"]
 def relevant(fn, q):
+    """Judge several frames across the clip; with SUBJECT_REQUIRED every frame must pass."""
+    offs = ["1","4","7"] if os.environ.get("SUBJECT_REQUIRED") else ["2"]
+    why = ""
+    for o in offs:
+        ok, why = relevant1(fn, q, o)
+        if not ok: return False, why
+    return True, why
+
+def relevant1(fn, q, off="2"):
     """Topic-match gate: a vision model must agree the frame fits the lesson. Fails closed."""
     try:
-        jf = fn + ".jpg"
-        subprocess.run(["ffmpeg","-y","-loglevel","error","-ss","2","-i",fn,"-frames:v","1","-vf","scale=480:-1",jf], check=True, timeout=60)
+        jf = fn + "." + off + ".jpg"
+        subprocess.run(["ffmpeg","-y","-loglevel","error","-ss",off,"-i",fn,"-frames:v","1","-vf","scale=480:-1",jf], check=True, timeout=60)
         img = base64.b64encode(open(jf, "rb").read()).decode()
         ask = (f"A how-to video titled '{topic['title']}' has this narration start: '{script_text[:260]}'. "
                f"This frame is candidate B-roll found with the search '{q}'. Accept only if the footage plausibly illustrates what the narrator is teaching "
@@ -314,9 +323,9 @@ def relevant(fn, q):
                 return bool(v.get("relevant")), str(v.get("reason", ""))[:80]
             except (SystemExit, KeyError, json.JSONDecodeError, IndexError) as e:
                 last = str(e)[:80]; time.sleep(3)
-        return True, "judge unavailable (soft pass): " + last
+        return (not os.environ.get("SUBJECT_REQUIRED")), "judge unavailable: " + last
     except Exception as e:
-        return True, "judge error (soft pass): " + str(e)[:80]
+        return (not os.environ.get("SUBJECT_REQUIRED")), "judge error: " + str(e)[:80]
 
 def covered():
     return sum(min(fdur(f), max(6.0, dur / max(1, len(clips)) + 0.8)) for f in clips)
