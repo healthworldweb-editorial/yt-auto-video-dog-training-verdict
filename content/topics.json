@@ -12,8 +12,9 @@
   {
    "id": 2,
    "title": "How to teach a dog to sit in 10 minutes",
-   "status": "pending",
-   "links": true
+   "status": "used",
+   "links": true,
+   "used_at": "2026-12-04T22:22:47Z"
   },
   {
    "id": 3,
@@ -180,6 +181,78 @@
   {
    "id": 30,
    "title": "Before you buy a dog training course: a checklist",
+   "status": "pending",
+   "links": true
+  },
+  {
+   "id": 31,
+   "title": "How to get a dog comfortable with nail trimming",
+   "status": "pending",
+   "links": true
+  },
+  {
+   "id": 32,
+   "title": "How to teach a dog the hand touch command",
+   "status": "pending",
+   "links": true
+  },
+  {
+   "id": 33,
+   "title": "How to prevent resource guarding with toys",
+   "status": "pending",
+   "links": true
+  },
+  {
+   "id": 34,
+   "title": "How to help a dog stay calm around the vacuum",
+   "status": "pending",
+   "links": true
+  },
+  {
+   "id": 35,
+   "title": "How to train a dog not to bark at the doorbell",
+   "status": "pending",
+   "links": true
+  },
+  {
+   "id": 36,
+   "title": "How to teach a dog to walk in the heel position",
+   "status": "pending",
+   "links": true
+  },
+  {
+   "id": 37,
+   "title": "How to make bath time less stressful for your dog",
+   "status": "pending",
+   "links": true
+  },
+  {
+   "id": 38,
+   "title": "How to help a puppy sleep through the night",
+   "status": "pending",
+   "links": true
+  },
+  {
+   "id": 39,
+   "title": "How to stop a dog from biting the leash",
+   "status": "pending",
+   "links": true
+  },
+  {
+   "id": 40,
+   "title": "How to teach a dog to wait patiently at doors",
+   "status": "pending",
+   "links": true
+  },
+  {
+   "id": 41,
+   "title": "Can you train an older dog? Tips for beginners",
+   "status": "pending",
+   "links": true
+  },
+  {
+   "id": 42,
+   "title": "How to teach a dog to play fetch correctly",
    "status": "pending",
    "links": true
   }
