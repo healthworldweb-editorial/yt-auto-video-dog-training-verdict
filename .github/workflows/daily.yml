@@ -25,6 +25,7 @@ jobs:
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
           OFFERS_JSON: ${{ secrets.OFFERS_JSON }}
           PRIVACY: ${{ vars.PRIVACY || 'private' }}
+          SUBJECT_REQUIRED: ${{ vars.SUBJECT_REQUIRED }}
           SCHEDULE_AHEAD: ${{ vars.SCHEDULE_AHEAD || '0' }}
           SLOT_HOURS_UTC: ${{ vars.SLOT_HOURS_UTC || '9,15,21' }}
           CHANNEL_NAME: Dog Training Verdict

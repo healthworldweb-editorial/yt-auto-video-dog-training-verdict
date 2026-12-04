@@ -315,14 +315,14 @@ def relevant1(fn, q, off="2"):
                + (f" HARD REQUIREMENT: {os.environ['SUBJECT_REQUIRED']}; reject the frame if that is not clearly visible (scenery, grass, textures, plants, rooms without it are rejected). " if os.environ.get("SUBJECT_REQUIRED") else "") + 'Reply JSON: {"relevant": true|false, "reason": "short"}')
         body = {"contents": [{"parts": [{"text": ask}, {"inlineData": {"mimeType": "image/jpeg", "data": img}}]}],
                 "generationConfig": {"responseMimeType": "application/json"}}
-        for m in ("gemini-3.5-flash-lite", "gemini-3.5-flash"):
+        for m in ("gemini-3.5-flash-lite", "gemini-3.5-flash", "gemini-3.5-flash-lite", "gemini-3.5-flash", "gemini-3.5-flash-lite"):
             try:
                 j = gem(m, body)
                 v = json.loads(j["candidates"][0]["content"]["parts"][0]["text"])
                 if isinstance(v, list): v = v[0]
                 return bool(v.get("relevant")), str(v.get("reason", ""))[:80]
             except (SystemExit, KeyError, json.JSONDecodeError, IndexError) as e:
-                last = str(e)[:80]; time.sleep(3)
+                last = str(e)[:80]; time.sleep(9)
         return (not os.environ.get("SUBJECT_REQUIRED")), "judge unavailable: " + last
     except Exception as e:
         return (not os.environ.get("SUBJECT_REQUIRED")), "judge error: " + str(e)[:80]
