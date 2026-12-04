@@ -480,7 +480,17 @@ res = json.loads(urllib.request.urlopen(req, timeout=900).read())
 vid = res["id"]
 log("UPLOADED https://youtu.be/" + vid, privacy)
 
-# 7. no affiliate link on how-to channels, so no comment
+# 7. affiliate link comment (only when this topic carries approved offers); pinning is done by a browser sweep (the API cannot pin)
+if USE_LINKS:
+    try:
+        _of2 = json.loads(os.environ["OFFERS_JSON"])
+        _ct = "Course mentioned for beginners: " + "\n".join(f"{o['name']}: {o['link']}" for o in _of2) + "\nAffiliate link: we may earn a commission at no extra cost to you. Check the seller's page yourself."
+        post("https://www.googleapis.com/youtube/v3/commentThreads?part=snippet",
+             {"snippet": {"videoId": vid, "topLevelComment": {"snippet": {"textOriginal": _ct}}}},
+             {"Authorization": "Bearer " + tok})
+        log("comment posted")
+    except SystemExit as e:
+        log("comment failed (non-fatal):", str(e)[:200])
 if publish_at:
     sch = load_sched(); sch.append({"vid": vid, "publishAt": publish_at, "name": product["name"], "link": "", "posted": True})
     json.dump(sch, open(SCHED, "w"), ensure_ascii=False, indent=1)
