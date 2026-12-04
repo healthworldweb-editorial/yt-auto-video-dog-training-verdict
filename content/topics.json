@@ -1,186 +1,187 @@
 {
-  "channel": "dog-training-verdict",
-  "rules": "Beginner how-to video. Calm, plain, honest, positive-reinforcement methods only. No guaranteed results, no invented stats or brand claims. For aggression, pain or sudden behavior change advise a vet or certified trainer. No Shorts. Affiliate link only where a real ClickBank dog-training offer page fits (to be supplied); otherwise none. Disclosure line in description.",
-  "topics": [
-    {
-      "id": 1,
-      "title": "How to start potty training a puppy",
-      "status": "pending",
-      "links": true
-    },
-    {
-      "id": 2,
-      "title": "How to teach a dog to sit in 10 minutes",
-      "status": "pending",
-      "links": true
-    },
-    {
-      "id": 3,
-      "title": "How to stop a puppy biting",
-      "status": "pending",
-      "links": true
-    },
-    {
-      "id": 4,
-      "title": "Leash pulling: how to fix it step by step",
-      "status": "pending",
-      "links": true
-    },
-    {
-      "id": 5,
-      "title": "How to teach recall (come when called)",
-      "status": "pending",
-      "links": true
-    },
-    {
-      "id": 6,
-      "title": "How to crate train a dog",
-      "status": "pending",
-      "links": true
-    },
-    {
-      "id": 7,
-      "title": "How to teach 'leave it'",
-      "status": "pending",
-      "links": true
-    },
-    {
-      "id": 8,
-      "title": "Why dogs bark and how to reduce it",
-      "status": "pending",
-      "links": true
-    },
-    {
-      "id": 9,
-      "title": "How to stop a dog jumping on guests",
-      "status": "pending",
-      "links": true
-    },
-    {
-      "id": 10,
-      "title": "How to socialize a puppy safely",
-      "status": "pending",
-      "links": true
-    },
-    {
-      "id": 11,
-      "title": "How to teach a dog to stay",
-      "status": "pending",
-      "links": true
-    },
-    {
-      "id": 12,
-      "title": "Separation anxiety basics: what to try first",
-      "status": "pending",
-      "links": true
-    },
-    {
-      "id": 13,
-      "title": "How to use treats the right way in training",
-      "status": "pending",
-      "links": true
-    },
-    {
-      "id": 14,
-      "title": "How long should a training session be",
-      "status": "pending",
-      "links": true
-    },
-    {
-      "id": 15,
-      "title": "Clicker training for beginners",
-      "status": "pending",
-      "links": true
-    },
-    {
-      "id": 16,
-      "title": "How to teach a dog to walk calmly past other dogs",
-      "status": "pending",
-      "links": true
-    },
-    {
-      "id": 17,
-      "title": "How to stop begging at the table",
-      "status": "pending",
-      "links": true
-    },
-    {
-      "id": 18,
-      "title": "How to teach 'down' and 'place'",
-      "status": "pending",
-      "links": true
-    },
-    {
-      "id": 19,
-      "title": "What to do when your dog ignores you outdoors",
-      "status": "pending",
-      "links": true
-    },
-    {
-      "id": 20,
-      "title": "How to train a rescue dog in the first week",
-      "status": "pending",
-      "links": true
-    },
-    {
-      "id": 21,
-      "title": "Basic training mistakes beginners make",
-      "status": "pending",
-      "links": true
-    },
-    {
-      "id": 22,
-      "title": "How to build a daily training routine",
-      "status": "pending",
-      "links": true
-    },
-    {
-      "id": 23,
-      "title": "Is a harness or collar better for training",
-      "status": "pending",
-      "links": true
-    },
-    {
-      "id": 24,
-      "title": "How to teach a dog to drop it",
-      "status": "pending",
-      "links": true
-    },
-    {
-      "id": 25,
-      "title": "How to stop chewing on furniture",
-      "status": "pending",
-      "links": true
-    },
-    {
-      "id": 26,
-      "title": "Training a dog to be calm in the car",
-      "status": "pending",
-      "links": true
-    },
-    {
-      "id": 27,
-      "title": "How to introduce a new dog to your home",
-      "status": "pending",
-      "links": true
-    },
-    {
-      "id": 28,
-      "title": "When to call a professional trainer or vet",
-      "status": "pending",
-      "links": true
-    },
-    {
-      "id": 29,
-      "title": "How to read dog body language",
-      "status": "pending",
-      "links": true
-    },
-    {
-      "id": 30,
-      "title": "Before you buy a dog training course: a checklist",
-      "status": "pending",
-      "links": true
-    }
-  ]
+ "channel": "dog-training-verdict",
+ "rules": "Beginner how-to video. Calm, plain, honest, positive-reinforcement methods only. No guaranteed results, no invented stats or brand claims. For aggression, pain or sudden behavior change advise a vet or certified trainer. No Shorts. Affiliate link only where a real ClickBank dog-training offer page fits (to be supplied); otherwise none. Disclosure line in description.",
+ "topics": [
+  {
+   "id": 1,
+   "title": "How to start potty training a puppy",
+   "status": "used",
+   "links": true,
+   "used_at": "2026-12-04T21:10:27Z"
+  },
+  {
+   "id": 2,
+   "title": "How to teach a dog to sit in 10 minutes",
+   "status": "pending",
+   "links": true
+  },
+  {
+   "id": 3,
+   "title": "How to stop a puppy biting",
+   "status": "pending",
+   "links": true
+  },
+  {
+   "id": 4,
+   "title": "Leash pulling: how to fix it step by step",
+   "status": "pending",
+   "links": true
+  },
+  {
+   "id": 5,
+   "title": "How to teach recall (come when called)",
+   "status": "pending",
+   "links": true
+  },
+  {
+   "id": 6,
+   "title": "How to crate train a dog",
+   "status": "pending",
+   "links": true
+  },
+  {
+   "id": 7,
+   "title": "How to teach 'leave it'",
+   "status": "pending",
+   "links": true
+  },
+  {
+   "id": 8,
+   "title": "Why dogs bark and how to reduce it",
+   "status": "pending",
+   "links": true
+  },
+  {
+   "id": 9,
+   "title": "How to stop a dog jumping on guests",
+   "status": "pending",
+   "links": true
+  },
+  {
+   "id": 10,
+   "title": "How to socialize a puppy safely",
+   "status": "pending",
+   "links": true
+  },
+  {
+   "id": 11,
+   "title": "How to teach a dog to stay",
+   "status": "pending",
+   "links": true
+  },
+  {
+   "id": 12,
+   "title": "Separation anxiety basics: what to try first",
+   "status": "pending",
+   "links": true
+  },
+  {
+   "id": 13,
+   "title": "How to use treats the right way in training",
+   "status": "pending",
+   "links": true
+  },
+  {
+   "id": 14,
+   "title": "How long should a training session be",
+   "status": "pending",
+   "links": true
+  },
+  {
+   "id": 15,
+   "title": "Clicker training for beginners",
+   "status": "pending",
+   "links": true
+  },
+  {
+   "id": 16,
+   "title": "How to teach a dog to walk calmly past other dogs",
+   "status": "pending",
+   "links": true
+  },
+  {
+   "id": 17,
+   "title": "How to stop begging at the table",
+   "status": "pending",
+   "links": true
+  },
+  {
+   "id": 18,
+   "title": "How to teach 'down' and 'place'",
+   "status": "pending",
+   "links": true
+  },
+  {
+   "id": 19,
+   "title": "What to do when your dog ignores you outdoors",
+   "status": "pending",
+   "links": true
+  },
+  {
+   "id": 20,
+   "title": "How to train a rescue dog in the first week",
+   "status": "pending",
+   "links": true
+  },
+  {
+   "id": 21,
+   "title": "Basic training mistakes beginners make",
+   "status": "pending",
+   "links": true
+  },
+  {
+   "id": 22,
+   "title": "How to build a daily training routine",
+   "status": "pending",
+   "links": true
+  },
+  {
+   "id": 23,
+   "title": "Is a harness or collar better for training",
+   "status": "pending",
+   "links": true
+  },
+  {
+   "id": 24,
+   "title": "How to teach a dog to drop it",
+   "status": "pending",
+   "links": true
+  },
+  {
+   "id": 25,
+   "title": "How to stop chewing on furniture",
+   "status": "pending",
+   "links": true
+  },
+  {
+   "id": 26,
+   "title": "Training a dog to be calm in the car",
+   "status": "pending",
+   "links": true
+  },
+  {
+   "id": 27,
+   "title": "How to introduce a new dog to your home",
+   "status": "pending",
+   "links": true
+  },
+  {
+   "id": 28,
+   "title": "When to call a professional trainer or vet",
+   "status": "pending",
+   "links": true
+  },
+  {
+   "id": 29,
+   "title": "How to read dog body language",
+   "status": "pending",
+   "links": true
+  },
+  {
+   "id": 30,
+   "title": "Before you buy a dog training course: a checklist",
+   "status": "pending",
+   "links": true
+  }
+ ]
 }
