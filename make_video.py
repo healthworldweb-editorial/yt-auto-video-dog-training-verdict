@@ -303,7 +303,7 @@ def relevant(fn, q):
         ask = (f"A how-to video titled '{topic['title']}' has this narration start: '{script_text[:260]}'. "
                f"This frame is candidate B-roll found with the search '{q}'. Accept only if the footage plausibly illustrates what the narrator is teaching "
                "(objects, actions or settings that belong to the lesson). Reject unrelated scenery, crowds, street scenes, random objects, decay, or anything a viewer would find off-topic. "
-               'Reply JSON: {"relevant": true|false, "reason": "short"}')
+               + (f" HARD REQUIREMENT: {os.environ['SUBJECT_REQUIRED']}; reject the frame if that is not clearly visible (scenery, grass, textures, plants, rooms without it are rejected). " if os.environ.get("SUBJECT_REQUIRED") else "") + 'Reply JSON: {"relevant": true|false, "reason": "short"}')
         body = {"contents": [{"parts": [{"text": ask}, {"inlineData": {"mimeType": "image/jpeg", "data": img}}]}],
                 "generationConfig": {"responseMimeType": "application/json"}}
         for m in ("gemini-3.5-flash-lite", "gemini-3.5-flash"):
@@ -352,7 +352,7 @@ for rnd in range(3):
     collect([str(x) for x in (rj.get("queries") if isinstance(rj, dict) else rj)][:10])
 if len(clips) < 3 or covered() + CARD_TOTAL < dur + 1:
     collect(["dog", "puppy", "dog leash", "dog walking", "dog park", "dog treat", "dog sitting", "puppy playing", "dog owner", "dog training"])
-if len(clips) < 3 or covered() + CARD_TOTAL < dur + 1:
+if (len(clips) < 3 or covered() + CARD_TOTAL < dur + 1) and not os.environ.get("SUBJECT_REQUIRED"):
     log("SOFT relevance mode: filling with motion+tag-matched clips, judge off")
     collect(list(meta["clip_queries"]) + ["woman reading", "hands writing notes", "person using laptop", "grocery shopping", "kitchen counter", "woman walking", "man reading", "hands typing"], judge=False)
 log("clips:", len(clips))
