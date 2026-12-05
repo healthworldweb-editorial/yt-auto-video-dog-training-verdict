@@ -19,8 +19,9 @@
   {
    "id": 3,
    "title": "How to stop a puppy biting",
-   "status": "pending",
-   "links": true
+   "status": "used",
+   "links": true,
+   "used_at": "2026-12-05T10:26:42Z"
   },
   {
    "id": 4,
