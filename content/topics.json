@@ -33,8 +33,9 @@
   {
    "id": 5,
    "title": "How to teach recall (come when called)",
-   "status": "pending",
-   "links": true
+   "status": "used",
+   "links": true,
+   "used_at": "2026-12-05T22:14:42Z"
   },
   {
    "id": 6,
