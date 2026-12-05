@@ -26,8 +26,9 @@
   {
    "id": 4,
    "title": "Leash pulling: how to fix it step by step",
-   "status": "pending",
-   "links": true
+   "status": "used",
+   "links": true,
+   "used_at": "2026-12-05T16:16:59Z"
   },
   {
    "id": 5,
