@@ -47,8 +47,9 @@
   {
    "id": 7,
    "title": "How to teach 'leave it'",
-   "status": "pending",
-   "links": true
+   "status": "used",
+   "links": true,
+   "used_at": "2026-12-06T16:18:27Z"
   },
   {
    "id": 8,
