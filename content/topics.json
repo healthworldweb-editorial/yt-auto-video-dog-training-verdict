@@ -40,8 +40,9 @@
   {
    "id": 6,
    "title": "How to crate train a dog",
-   "status": "pending",
-   "links": true
+   "status": "used",
+   "links": true,
+   "used_at": "2026-12-06T10:23:33Z"
   },
   {
    "id": 7,
