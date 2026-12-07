@@ -68,8 +68,9 @@
   {
    "id": 10,
    "title": "How to socialize a puppy safely",
-   "status": "pending",
-   "links": true
+   "status": "used",
+   "links": true,
+   "used_at": "2026-12-07T16:33:13Z"
   },
   {
    "id": 11,
