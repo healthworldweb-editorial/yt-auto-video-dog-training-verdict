@@ -75,8 +75,9 @@
   {
    "id": 11,
    "title": "How to teach a dog to stay",
-   "status": "pending",
-   "links": true
+   "status": "used",
+   "links": true,
+   "used_at": "2026-12-07T22:32:23Z"
   },
   {
    "id": 12,
