@@ -89,8 +89,9 @@
   {
    "id": 13,
    "title": "How to use treats the right way in training",
-   "status": "pending",
-   "links": true
+   "status": "used",
+   "links": true,
+   "used_at": "2026-12-08T16:35:42Z"
   },
   {
    "id": 14,
