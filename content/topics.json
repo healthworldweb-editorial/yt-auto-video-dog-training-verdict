@@ -82,8 +82,9 @@
   {
    "id": 12,
    "title": "Separation anxiety basics: what to try first",
-   "status": "pending",
-   "links": true
+   "status": "used",
+   "links": true,
+   "used_at": "2026-12-08T10:30:48Z"
   },
   {
    "id": 13,
