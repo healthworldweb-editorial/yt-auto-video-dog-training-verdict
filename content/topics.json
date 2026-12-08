@@ -96,8 +96,9 @@
   {
    "id": 14,
    "title": "How long should a training session be",
-   "status": "pending",
-   "links": true
+   "status": "used",
+   "links": true,
+   "used_at": "2026-12-08T22:27:17Z"
   },
   {
    "id": 15,
@@ -264,6 +265,78 @@
   {
    "id": 42,
    "title": "How to teach a dog to play fetch correctly",
+   "status": "pending",
+   "links": true
+  },
+  {
+   "id": 43,
+   "title": "How to brush your dog's teeth without a fight",
+   "status": "pending",
+   "links": true
+  },
+  {
+   "id": 44,
+   "title": "How to introduce a dog to a new cat safely",
+   "status": "pending",
+   "links": true
+  },
+  {
+   "id": 45,
+   "title": "How to teach a dog to wipe their muddy paws",
+   "status": "pending",
+   "links": true
+  },
+  {
+   "id": 46,
+   "title": "How to help a dog settle down inside a crate",
+   "status": "pending",
+   "links": true
+  },
+  {
+   "id": 47,
+   "title": "How to feed a fast eating dog more slowly",
+   "status": "pending",
+   "links": true
+  },
+  {
+   "id": 48,
+   "title": "How to introduce a puppy to stairs safely",
+   "status": "pending",
+   "links": true
+  },
+  {
+   "id": 49,
+   "title": "How to help a dog stay calm during a storm",
+   "status": "pending",
+   "links": true
+  },
+  {
+   "id": 50,
+   "title": "How to teach a dog to find hidden treats",
+   "status": "pending",
+   "links": true
+  },
+  {
+   "id": 51,
+   "title": "How to choose the right brush for your dog's coat",
+   "status": "pending",
+   "links": true
+  },
+  {
+   "id": 52,
+   "title": "How to help an older dog get onto the couch",
+   "status": "pending",
+   "links": true
+  },
+  {
+   "id": 53,
+   "title": "How to check your dog for ticks properly",
+   "status": "pending",
+   "links": true
+  },
+  {
+   "id": 54,
+   "title": "How to stop a dog from counter surfing",
    "status": "pending",
    "links": true
   }
