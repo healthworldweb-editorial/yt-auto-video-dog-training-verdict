@@ -117,8 +117,9 @@
   {
    "id": 17,
    "title": "How to stop begging at the table",
-   "status": "pending",
-   "links": true
+   "status": "used",
+   "links": true,
+   "used_at": "2026-12-09T22:36:43Z"
   },
   {
    "id": 18,
