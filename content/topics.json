@@ -131,8 +131,9 @@
   {
    "id": 19,
    "title": "What to do when your dog ignores you outdoors",
-   "status": "pending",
-   "links": true
+   "status": "used",
+   "links": true,
+   "used_at": "2026-12-10T17:03:34Z"
   },
   {
    "id": 20,
