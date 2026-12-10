@@ -138,8 +138,9 @@
   {
    "id": 20,
    "title": "How to train a rescue dog in the first week",
-   "status": "pending",
-   "links": true
+   "status": "used",
+   "links": true,
+   "used_at": "2026-12-10T22:46:02Z"
   },
   {
    "id": 21,
