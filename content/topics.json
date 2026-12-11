@@ -159,8 +159,9 @@
   {
    "id": 23,
    "title": "Is a harness or collar better for training",
-   "status": "pending",
-   "links": true
+   "status": "used",
+   "links": true,
+   "used_at": "2026-12-11T22:36:54Z"
   },
   {
    "id": 24,
