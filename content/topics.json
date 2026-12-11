@@ -145,8 +145,9 @@
   {
    "id": 21,
    "title": "Basic training mistakes beginners make",
-   "status": "pending",
-   "links": true
+   "status": "used",
+   "links": true,
+   "used_at": "2026-12-11T11:07:32Z"
   },
   {
    "id": 22,
