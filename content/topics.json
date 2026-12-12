@@ -180,8 +180,9 @@
   {
    "id": 26,
    "title": "Training a dog to be calm in the car",
-   "status": "pending",
-   "links": true
+   "status": "used",
+   "links": true,
+   "used_at": "2026-12-12T22:37:00Z"
   },
   {
    "id": 27,
@@ -348,6 +349,78 @@
   {
    "id": 54,
    "title": "How to stop a dog from counter surfing",
+   "status": "pending",
+   "links": true
+  },
+  {
+   "id": 55,
+   "title": "How to give a dog liquid medicine peacefully",
+   "status": "pending",
+   "links": true
+  },
+  {
+   "id": 56,
+   "title": "How to help a dog wear a winter coat",
+   "status": "pending",
+   "links": true
+  },
+  {
+   "id": 57,
+   "title": "How to store dog treats the right way",
+   "status": "pending",
+   "links": true
+  },
+  {
+   "id": 58,
+   "title": "How to measure your dog for a harness",
+   "status": "pending",
+   "links": true
+  },
+  {
+   "id": 59,
+   "title": "How to help a dog adjust to a new baby",
+   "status": "pending",
+   "links": true
+  },
+  {
+   "id": 60,
+   "title": "How to check your dog for fleas at home",
+   "status": "pending",
+   "links": true
+  },
+  {
+   "id": 61,
+   "title": "How to set up a safe puppy play zone",
+   "status": "pending",
+   "links": true
+  },
+  {
+   "id": 62,
+   "title": "How to help a dog accept wearing boots",
+   "status": "pending",
+   "links": true
+  },
+  {
+   "id": 63,
+   "title": "How to teach a dog to catch a soft toy",
+   "status": "pending",
+   "links": true
+  },
+  {
+   "id": 64,
+   "title": "How to clean dog ear flaps gently",
+   "status": "pending",
+   "links": true
+  },
+  {
+   "id": 65,
+   "title": "How to help a blind dog navigate indoors",
+   "status": "pending",
+   "links": true
+  },
+  {
+   "id": 66,
+   "title": "How to build a backyard agility tunnel",
    "status": "pending",
    "links": true
   }
