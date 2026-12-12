@@ -166,8 +166,9 @@
   {
    "id": 24,
    "title": "How to teach a dog to drop it",
-   "status": "pending",
-   "links": true
+   "status": "used",
+   "links": true,
+   "used_at": "2026-12-12T10:41:33Z"
   },
   {
    "id": 25,
