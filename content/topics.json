@@ -187,8 +187,9 @@
   {
    "id": 27,
    "title": "How to introduce a new dog to your home",
-   "status": "pending",
-   "links": true
+   "status": "used",
+   "links": true,
+   "used_at": "2026-12-13T10:53:12Z"
   },
   {
    "id": 28,
