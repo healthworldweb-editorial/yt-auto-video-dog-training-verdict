@@ -194,8 +194,9 @@
   {
    "id": 28,
    "title": "When to call a professional trainer or vet",
-   "status": "pending",
-   "links": true
+   "status": "used",
+   "links": true,
+   "used_at": "2026-12-13T16:33:49Z"
   },
   {
    "id": 29,
