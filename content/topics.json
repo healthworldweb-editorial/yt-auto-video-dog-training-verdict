@@ -201,8 +201,9 @@
   {
    "id": 29,
    "title": "How to read dog body language",
-   "status": "pending",
-   "links": true
+   "status": "used",
+   "links": true,
+   "used_at": "2026-12-13T22:34:45Z"
   },
   {
    "id": 30,
