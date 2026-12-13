@@ -501,10 +501,22 @@ if USE_LINKS:
     try:
         _of2 = json.loads(os.environ["OFFERS_JSON"])
         _ct = "Course mentioned for beginners: " + "\n".join(f"{o['name']}: {o['link']}" for o in _of2) + "\nAffiliate link: we may earn a commission at no extra cost to you. Check the seller's page yourself."
-        post("https://www.googleapis.com/youtube/v3/commentThreads?part=snippet",
+        _cr = post("https://www.googleapis.com/youtube/v3/commentThreads?part=snippet",
              {"snippet": {"videoId": vid, "topLevelComment": {"snippet": {"textOriginal": _ct}}}},
              {"Authorization": "Bearer " + tok})
         log("comment posted")
+        # verify the comment is actually retrievable. No retry here: a miss is
+        # surfaced in the log, never double-posted.
+        try:
+            _cid = _cr.get("id") if isinstance(_cr, dict) else None
+            _vr = get("https://www.googleapis.com/youtube/v3/comments?part=snippet&id=" + str(_cid),
+                      {"Authorization": "Bearer " + tok})
+            _items = _vr.get("items", []) if isinstance(_vr, dict) else []
+            _ok = bool(_cid) and any(i.get("id") == _cid and _ct[:60] in i.get("snippet", {}).get("textOriginal", "") for i in _items)
+            if _ok: log("comment verified", _cid)
+            else: log("COMMENT NOT VERIFIED", _cid)
+        except Exception as _ve:
+            log("COMMENT NOT VERIFIED (readback error):", str(_ve)[:160])
     except SystemExit as e:
         log("comment failed (non-fatal):", str(e)[:200])
 if publish_at:
