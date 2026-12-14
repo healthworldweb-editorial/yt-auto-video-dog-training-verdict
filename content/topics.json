@@ -215,8 +215,9 @@
   {
    "id": 31,
    "title": "How to get a dog comfortable with nail trimming",
-   "status": "pending",
-   "links": true
+   "status": "used",
+   "links": true,
+   "used_at": "2026-12-14T17:07:30Z"
   },
   {
    "id": 32,
