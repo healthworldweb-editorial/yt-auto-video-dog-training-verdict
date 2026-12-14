@@ -208,8 +208,9 @@
   {
    "id": 30,
    "title": "Before you buy a dog training course: a checklist",
-   "status": "pending",
-   "links": true
+   "status": "used",
+   "links": true,
+   "used_at": "2026-12-14T11:30:20Z"
   },
   {
    "id": 31,
