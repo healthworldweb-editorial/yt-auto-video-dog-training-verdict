@@ -96,6 +96,34 @@ def get(url, headers=None):
     req = urllib.request.Request(url, headers=h)
     return json.loads(urllib.request.urlopen(req, timeout=60).read())
 
+def verify_affiliate_thread(response, video_id, expected_text, read):
+    thread_id = response.get("id") if isinstance(response, dict) else None
+    if not isinstance(thread_id, str) or not thread_id.strip():
+        return False, "missing-thread-id"
+    query = urllib.parse.urlencode({"part": "snippet", "id": thread_id, "textFormat": "plainText"})
+    result = read("https://www.googleapis.com/youtube/v3/commentThreads?" + query)
+    items = result.get("items") if isinstance(result, dict) else None
+    if not isinstance(items, list):
+        return False, "malformed-readback"
+    matches = [item for item in items if isinstance(item, dict) and item.get("id") == thread_id]
+    if len(matches) != 1:
+        return False, "thread-not-unique-or-missing"
+    thread = matches[0].get("snippet")
+    if not isinstance(thread, dict) or thread.get("videoId") != video_id:
+        return False, "wrong-or-missing-video"
+    if thread.get("isPublic") is not True:
+        return False, "not-public-in-api"
+    top = thread.get("topLevelComment")
+    top_snippet = top.get("snippet") if isinstance(top, dict) else None
+    if not isinstance(top_snippet, dict):
+        return False, "missing-top-level-comment"
+    def normalize(text):
+        return text.replace("\r\n", "\n").replace("\r", "\n").strip()
+    original = top_snippet.get("textOriginal")
+    if not isinstance(original, str) or normalize(original) != normalize(expected_text):
+        return False, "full-text-mismatch"
+    return True, thread_id
+
 def dl(url, fn):
     req = urllib.request.Request(url, headers=dict(UA))
     with urllib.request.urlopen(req, timeout=120) as r, open(fn, "wb") as f:
@@ -505,18 +533,14 @@ if USE_LINKS:
              {"snippet": {"videoId": vid, "topLevelComment": {"snippet": {"textOriginal": _ct}}}},
              {"Authorization": "Bearer " + tok})
         log("comment posted")
-        # verify the comment is actually retrievable. No retry here: a miss is
-        # surfaced in the log, never double-posted.
+        # Probe once by thread ID; a missed readback must never repeat the insert.
         try:
-            _cid = _cr.get("id") if isinstance(_cr, dict) else None
-            _vr = get("https://www.googleapis.com/youtube/v3/comments?part=snippet&id=" + str(_cid),
-                      {"Authorization": "Bearer " + tok})
-            _items = _vr.get("items", []) if isinstance(_vr, dict) else []
-            _ok = bool(_cid) and any(i.get("id") == _cid and _ct[:60] in i.get("snippet", {}).get("textOriginal", "") for i in _items)
-            if _ok: log("comment verified", _cid)
-            else: log("COMMENT NOT VERIFIED", _cid)
+            _ok, _detail = verify_affiliate_thread(
+                _cr, vid, _ct, lambda url: get(url, {"Authorization": "Bearer " + tok}))
+            if _ok: log("comment verified", _detail)
+            else: log("COMMENT NOT VERIFIED", _detail)
         except Exception as _ve:
-            log("COMMENT NOT VERIFIED (readback error):", str(_ve)[:160])
+            log("COMMENT NOT VERIFIED (readback error)", type(_ve).__name__, getattr(_ve, "code", ""))
     except SystemExit as e:
         log("comment failed (non-fatal):", str(e)[:200])
 if publish_at:
