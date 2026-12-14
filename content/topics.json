@@ -222,8 +222,9 @@
   {
    "id": 32,
    "title": "How to teach a dog the hand touch command",
-   "status": "pending",
-   "links": true
+   "status": "used",
+   "links": true,
+   "used_at": "2026-12-14T22:44:39Z"
   },
   {
    "id": 33,
