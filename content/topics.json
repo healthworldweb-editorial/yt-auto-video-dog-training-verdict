@@ -229,8 +229,9 @@
   {
    "id": 33,
    "title": "How to prevent resource guarding with toys",
-   "status": "pending",
-   "links": true
+   "status": "used",
+   "links": true,
+   "used_at": "2026-12-15T11:07:06Z"
   },
   {
    "id": 34,
