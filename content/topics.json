@@ -243,8 +243,9 @@
   {
    "id": 35,
    "title": "How to train a dog not to bark at the doorbell",
-   "status": "pending",
-   "links": true
+   "status": "used",
+   "links": true,
+   "used_at": "2026-12-15T22:45:17Z"
   },
   {
    "id": 36,
