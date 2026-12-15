@@ -236,8 +236,9 @@
   {
    "id": 34,
    "title": "How to help a dog stay calm around the vacuum",
-   "status": "pending",
-   "links": true
+   "status": "used",
+   "links": true,
+   "used_at": "2026-12-15T16:59:47Z"
   },
   {
    "id": 35,
