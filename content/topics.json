@@ -264,8 +264,9 @@
   {
    "id": 38,
    "title": "How to help a puppy sleep through the night",
-   "status": "pending",
-   "links": true
+   "status": "used",
+   "links": true,
+   "used_at": "2026-12-16T22:07:53Z"
   },
   {
    "id": 39,
@@ -432,6 +433,78 @@
   {
    "id": 66,
    "title": "How to build a backyard agility tunnel",
+   "status": "pending",
+   "links": true
+  },
+  {
+   "id": 67,
+   "title": "How to teach a dog to ring a bell to go outside",
+   "status": "pending",
+   "links": true
+  },
+  {
+   "id": 68,
+   "title": "How to help a dog feel safe during fireworks",
+   "status": "pending",
+   "links": true
+  },
+  {
+   "id": 69,
+   "title": "How to clean dog wrinkles and skin folds safely",
+   "status": "pending",
+   "links": true
+  },
+  {
+   "id": 70,
+   "title": "How to help a dog relax during grooming brush-outs",
+   "status": "pending",
+   "links": true
+  },
+  {
+   "id": 71,
+   "title": "How to teach a dog to back up on cue",
+   "status": "pending",
+   "links": true
+  },
+  {
+   "id": 72,
+   "title": "How to check a dog's paws for cuts or burrs",
+   "status": "pending",
+   "links": true
+  },
+  {
+   "id": 73,
+   "title": "How to teach a dog to share space peacefully",
+   "status": "pending",
+   "links": true
+  },
+  {
+   "id": 74,
+   "title": "How to help a dog get used to wearing a cone",
+   "status": "pending",
+   "links": true
+  },
+  {
+   "id": 75,
+   "title": "How to teach a dog to close an open door",
+   "status": "pending",
+   "links": true
+  },
+  {
+   "id": 76,
+   "title": "How to help a dog adjust to wearing life jackets",
+   "status": "pending",
+   "links": true
+  },
+  {
+   "id": 77,
+   "title": "How to teach a dog to target a stick",
+   "status": "pending",
+   "links": true
+  },
+  {
+   "id": 78,
+   "title": "How to help a nervous dog accept gentle petting",
    "status": "pending",
    "links": true
   }
