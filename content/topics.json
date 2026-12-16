@@ -250,8 +250,9 @@
   {
    "id": 36,
    "title": "How to teach a dog to walk in the heel position",
-   "status": "pending",
-   "links": true
+   "status": "used",
+   "links": true,
+   "used_at": "2026-12-16T10:20:37Z"
   },
   {
    "id": 37,
