@@ -257,8 +257,9 @@
   {
    "id": 37,
    "title": "How to make bath time less stressful for your dog",
-   "status": "pending",
-   "links": true
+   "status": "used",
+   "links": true,
+   "used_at": "2026-12-16T16:07:18Z"
   },
   {
    "id": 38,
