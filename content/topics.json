@@ -285,8 +285,9 @@
   {
    "id": 41,
    "title": "Can you train an older dog? Tips for beginners",
-   "status": "pending",
-   "links": true
+   "status": "used",
+   "links": true,
+   "used_at": "2026-12-17T22:02:17Z"
   },
   {
    "id": 42,
