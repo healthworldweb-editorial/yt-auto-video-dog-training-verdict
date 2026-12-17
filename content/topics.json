@@ -278,8 +278,9 @@
   {
    "id": 40,
    "title": "How to teach a dog to wait patiently at doors",
-   "status": "pending",
-   "links": true
+   "status": "used",
+   "links": true,
+   "used_at": "2026-12-17T16:08:00Z"
   },
   {
    "id": 41,
