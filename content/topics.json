@@ -271,8 +271,9 @@
   {
    "id": 39,
    "title": "How to stop a dog from biting the leash",
-   "status": "pending",
-   "links": true
+   "status": "used",
+   "links": true,
+   "used_at": "2026-12-17T10:14:46Z"
   },
   {
    "id": 40,
