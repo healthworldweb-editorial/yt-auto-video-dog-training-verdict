@@ -306,8 +306,9 @@
   {
    "id": 44,
    "title": "How to introduce a dog to a new cat safely",
-   "status": "pending",
-   "links": true
+   "status": "used",
+   "links": true,
+   "used_at": "2026-12-18T22:00:19Z"
   },
   {
    "id": 45,
