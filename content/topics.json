@@ -292,8 +292,9 @@
   {
    "id": 42,
    "title": "How to teach a dog to play fetch correctly",
-   "status": "pending",
-   "links": true
+   "status": "used",
+   "links": true,
+   "used_at": "2026-12-18T10:12:41Z"
   },
   {
    "id": 43,
