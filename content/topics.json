@@ -299,8 +299,9 @@
   {
    "id": 43,
    "title": "How to brush your dog's teeth without a fight",
-   "status": "pending",
-   "links": true
+   "status": "used",
+   "links": true,
+   "used_at": "2026-12-18T16:05:42Z"
   },
   {
    "id": 44,
